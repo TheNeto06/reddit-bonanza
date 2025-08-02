@@ -1,3 +1,4 @@
+SMODS.optional_features.quantum_enhancements = true
 
 SMODS.Atlas {
 	-- Key for code to find it with
@@ -30,6 +31,21 @@ SMODS.Atlas {
 	px = 69,
 	-- Height of each sprite in 1x size
 	py = 94
+}
+
+SMODS.Atlas {
+	-- Key for code to find it with
+  key = 'reddit_blinds',
+	-- The name of the file, for the code to pull the atlas from
+  path = 'blinds.png',
+	-- Width of each sprite in 1x size
+  px = 34,
+	-- Height of each sprite in 1x size
+  py = 34,
+	-- Frame count of the animation atlas
+  frames = 21,
+	-- Atlas type
+  atlas_table = 'ANIMATION_ATLAS'
 }
 
 SMODS.Atlas({
