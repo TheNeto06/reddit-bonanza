@@ -1,0 +1,25 @@
+-- JOKER NAME
+SMODS.Joker {
+	key = 'JOKER ID',
+	blueprint_compat = true,
+
+    config = { extra = { } },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { } }
+    end,
+
+	rarity = RARITY,
+	
+	atlas = 'reddit_jokers',
+	pos = { x = X, y = Y },
+
+	cost = COST,
+
+	calculate = function(self, card, context)
+        -- CALCULATE
+	end,
+
+    set_badges = function(self, card, badges)
+        badges[#badges+1] = credit_badge('USER', false)
+	end
+}
